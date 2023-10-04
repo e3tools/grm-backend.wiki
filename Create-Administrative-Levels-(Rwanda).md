@@ -1,11 +1,11 @@
 ## Create Administrative Levels (Rwanda)
+--------------
 
 Your should have your particpants in comma separated CSV file Separated by `,` 
-
 The CSV should have headers (For Rwanda):
 ---------
 Latitude |	Longitude |	District |	Sector	Cell|
--------
+--------
 
 then use the following command:
 
