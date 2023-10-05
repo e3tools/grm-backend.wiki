@@ -3,7 +3,8 @@
 You should have your participants in a separated CSV file Separated by `,` 
 The CSV should have headers (For Rwanda):
 
-Latitude |	Longitude |	District |	Sector | Cell|
+Latitude | Longitude |  Name | District | Sector | Cell | ID No | Telephone
+-- | -- | -- | -- | -- | -- | -- | -- 
 
 then use the following command:
 
